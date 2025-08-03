@@ -1,0 +1,34 @@
+{
+  "name": "zen-todo-app",
+  "version": "1.0.0",
+  "description": "Full-stack todo application with React frontend and Node.js backend",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../zen-todo-auth && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd zen-todo-auth && npm run dev",
+    "build": "cd zen-todo-auth && npm run build",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd zen-todo-auth && npm run preview",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "todo",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "typescript",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+} 
